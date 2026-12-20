@@ -44,21 +44,14 @@ void loop() {
 ## <img src="https://cdn.simpleicons.org/raspberrypi/FF2E93" height="28" align="center"/>&nbsp; System Status
 
 <div align="center">
-
-| Module | Details |
-|:---|:---|
-| **Name** | Abya Rao |
-| **Location** | Bettiah, Bihar |
-| **Education** | B.Tech CSE, Sophomore @ JUET |
-| **Interests** | IoT, Web Dev, Cybersecurity, Data Science |
-| **Learning** | Python, NodeJS, Java |
-| **Hobbies** | Reading, Journaling |
-
+<img src="https://raw.githubusercontent.com/abya-r/abya-r/main/status.svg" width="840" alt="System status: Abya Rao, Bettiah Bihar, B.Tech CSE sophomore at JUET. Interests: IoT, Web Dev, Cybersecurity, Data Science. Learning: Python, NodeJS, Java. Hobbies: Reading, Journaling."/>
 </div>
 
 <br/>
 
 ## <img src="https://cdn.simpleicons.org/platformio/00E5FF" height="28" align="center"/>&nbsp; Tools and Tech Stack
+
+<img align="right" src="https://raw.githubusercontent.com/abya-r/abya-r/main/spider.svg" width="150" alt="A spider hanging from a thread of web"/>
 
 <h3>Hardware</h3>
 <p align="left">
@@ -81,7 +74,7 @@ void loop() {
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" width="45" height="45" title="CSS3"/>
 </p>
 
-<br/>
+<br clear="all"/>
 
 ## <img src="https://cdn.simpleicons.org/github/FF2E93" height="28" align="center"/>&nbsp; GitHub Telemetry
 
@@ -114,6 +107,10 @@ void loop() {
 <a href="https://github.com/abya-r"><img src="https://img.shields.io/badge/GitHub-abya--r-FF2E93?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0A12"/></a>
 
 <br/>
+
+[linkedin.com/in/abya-rao](https://www.linkedin.com/in/abya-rao/)
+
+<br/><br/>
 
 `> status: online  |  ready to collaborate`
 
