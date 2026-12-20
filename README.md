@@ -115,8 +115,6 @@ void loop() {
 
 <br/>
 
-[linkedin.com/in/abya-rao](https://www.linkedin.com/in/abya-rao/)
-
 <br/><br/>
 
 `> status: online  |  ready to collaborate`
