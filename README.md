@@ -115,8 +115,6 @@ void loop() {
 
 <br/>
 
-<br/><br/>
-
 `> status: online  |  ready to collaborate`
 
 </div>
