@@ -10,6 +10,7 @@
 ![C++](https://img.shields.io/badge/C++-00E5FF?style=for-the-badge&logo=cplusplus&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-FF2E93?style=for-the-badge&logo=python&logoColor=white)
 ![IoT](https://img.shields.io/badge/IoT-00E5FF?style=for-the-badge&logo=internetcomputer&logoColor=black)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-FF2E93?style=for-the-badge&labelColor=0B0A12)](https://www.linkedin.com/in/abya-rao/)
 
 </div>
 
@@ -109,8 +110,12 @@ void loop() {
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/abya-rao/"><img src="https://img.shields.io/badge/LinkedIn-Connect-00E5FF?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
-<a href="https://github.com/abya-r"><img src="https://img.shields.io/badge/GitHub-abya--r-FF2E93?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/abya-rao/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-00E5FF?style=for-the-badge&labelColor=0B0A12"/></a>
+<a href="https://github.com/abya-r"><img src="https://img.shields.io/badge/GitHub-abya--r-FF2E93?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0A12"/></a>
+
+<br/>
+
+[linkedin.com/in/abya-rao](https://www.linkedin.com/in/abya-rao/)
 
 <br/><br/>
 
