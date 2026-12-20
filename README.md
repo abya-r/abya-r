@@ -1,9 +1,9 @@
 <!-- ===================== HEADER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00979D,100:C51A4A&height=260&section=header&text=ABYA%20RAO&fontSize=80&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=//%20Building%20smart%20things%20that%20think%2C%20sense%20%26%20move&descSize=20&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00444A,40:00979D,100:75A928&height=260&section=header&text=ABYA%20RAO&fontSize=80&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=//%20Building%20smart%20things%20that%20think%2C%20sense%20and%20move&descSize=20&descAlignY=60" width="100%"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%3E+Booting+Abya.exe+...;%3E+Exploring+IoT+%26+Robotics;%3E+B.Tech+CSE+%40+JUET;%3E+Let's+build+something+cool)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%3E+Booting+Abya.exe+...;%3E+Exploring+IoT+and+Robotics;%3E+B.Tech+CSE+%40+JUET;%3E+Let's+build+something+cool+%F0%9F%A4%96)](https://git.io/typing-svg)
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
@@ -73,7 +73,7 @@ void loop() {
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="45" height="45" title="C++"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" height="45" title="Python"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-plain.svg" width="45" height="45" title="Git"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45" title="GitHub"/>
+<img src="https://cdn.simpleicons.org/github/8B949E" width="45" height="45" title="GitHub"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="45" height="45" title="MySQL"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unix/unix-original.svg" width="45" height="45" title="Unix"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain-wordmark.svg" width="45" height="45" title="HTML5"/>
@@ -104,21 +104,17 @@ void loop() {
 
 <br/>
 
-## <img src="https://cdn.simpleicons.org/linkedin/C51A4A" height="28" align="center"/>&nbsp; Let's Connect
+## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="28" align="center"/>&nbsp; Let's Connect
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/abya-rao/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/abya-r">
-  <img src="https://img.shields.io/badge/GitHub-abya--r-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://www.linkedin.com/in/abya-rao/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/abya-r"><img src="https://img.shields.io/badge/GitHub-abya--r-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
-`> signal strength: ▂▄▆█  |  status: online  |  ready to collaborate`
+`> status: online  |  ready to collaborate`
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C51A4A,50:00979D,100:0D1117&height=140&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:75A928,60:00979D,100:00444A&height=140&section=footer" width="100%"/>
