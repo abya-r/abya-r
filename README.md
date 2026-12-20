@@ -3,7 +3,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%3E+Booting+Abya.exe+...;%3E+Arduino+%2B+Raspberry+Pi+%2B+Code;%3E+Exploring+IoT+%26+Robotics;%3E+B.Tech+CSE+%40+JUET;%3E+Let's+build+something+cool+%F0%9F%A4%96)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%3E+Booting+Abya.exe+...;%3E+Exploring+IoT+%26+Robotics;%3E+B.Tech+CSE+%40+JUET;%3E+Let's+build+something+cool)](https://git.io/typing-svg)
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
@@ -15,7 +15,7 @@
 
 <br/>
 
-## 🔌 `void setup()` — About Me
+## <img src="https://cdn.simpleicons.org/arduino/00979D" height="28" align="center"/>&nbsp; void setup() : About Me
 
 ```cpp
 #include <Abya.h>
@@ -34,39 +34,39 @@ void setup() {
 void loop() {
   learn();
   build();
-  debug();   // repeat forever 🔁
+  debug();   // repeat forever
 }
 ```
 
 <br/>
 
-## 📟 System Status
+## <img src="https://cdn.simpleicons.org/raspberrypi/C51A4A" height="28" align="center"/>&nbsp; System Status
 
 <div align="center">
 
-| 🧠 Module | ⚙️ Details |
+| Module | Details |
 |:---|:---|
-| 👤 **Name** | Abya Rao |
-| 📍 **Location** | Bettiah, Bihar |
-| 🎓 **Education** | B.Tech CSE, Sophomore @ JUET |
-| 📡 **Interests** | IoT • Web Dev • Cybersecurity • Data Science |
-| 🌱 **Learning** | Python • NodeJS • Java |
-| 📖 **Hobbies** | Reading • Journaling |
+| **Name** | Abya Rao |
+| **Location** | Bettiah, Bihar |
+| **Education** | B.Tech CSE, Sophomore @ JUET |
+| **Interests** | IoT, Web Dev, Cybersecurity, Data Science |
+| **Learning** | Python, NodeJS, Java |
+| **Hobbies** | Reading, Journaling |
 
 </div>
 
 <br/>
 
-## 🛠️ Tools & Tech Stack
+## <img src="https://cdn.simpleicons.org/platformio/00FF9C" height="28" align="center"/>&nbsp; Tools and Tech Stack
 
-<h3>🔧 Hardware</h3>
+<h3>Hardware</h3>
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="50" height="50" title="Arduino"/>
 &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" width="50" height="50" title="Raspberry Pi"/>
 </p>
 
-<h3>💻 Software</h3>
+<h3>Software</h3>
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" width="45" height="45" title="VS Code"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="45" height="45" title="C"/>
@@ -82,7 +82,7 @@ void loop() {
 
 <br/>
 
-## 📊 GitHub Telemetry
+## <img src="https://cdn.simpleicons.org/github/00979D" height="28" align="center"/>&nbsp; GitHub Telemetry
 
 <div align="center">
 
@@ -93,7 +93,7 @@ void loop() {
 
 <br/>
 
-## 🐍 Contribution Snake
+## <img src="https://cdn.simpleicons.org/python/00FF9C" height="28" align="center"/>&nbsp; Contribution Snake
 
 <div align="center">
 <picture>
@@ -104,7 +104,7 @@ void loop() {
 
 <br/>
 
-## 📡 Let's Connect
+## <img src="https://cdn.simpleicons.org/linkedin/C51A4A" height="28" align="center"/>&nbsp; Let's Connect
 
 <div align="center">
 
@@ -122,6 +122,3 @@ void loop() {
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C51A4A,50:00979D,100:0D1117&height=140&section=footer" width="100%"/>
-
-## My GitHub History
-![snake](https://raw.githubusercontent.com/abya-r/abya-r/output/github-contribution-grid-snake.svg)
