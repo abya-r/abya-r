@@ -1,21 +1,21 @@
 <!-- ===================== HEADER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00444A,40:00979D,100:75A928&height=260&section=header&text=ABYA%20RAO&fontSize=80&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=//%20Building%20smart%20things%20that%20think%2C%20sense%20and%20move&descSize=20&descAlignY=60" width="100%"/>
+<img src="https://raw.githubusercontent.com/abya-r/abya-r/main/header.svg" width="100%" alt="Abya Rao"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%3E+Booting+Abya.exe+...;%3E+Exploring+IoT+and+Robotics;%3E+B.Tech+CSE+%40+JUET;%3E+Let's+build+something+cool+%F0%9F%A4%96)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=%3E+Booting+Abya.exe+...;%3E+Exploring+IoT+and+Robotics;%3E+B.Tech+CSE+%40+JUET;%3E+Let's+build+something+cool+%F0%9F%A4%96)](https://git.io/typing-svg)
 
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
-![IoT](https://img.shields.io/badge/IoT-00FF9C?style=for-the-badge&logo=internetcomputer&logoColor=black)
+![Arduino](https://img.shields.io/badge/Arduino-00E5FF?style=for-the-badge&logo=arduino&logoColor=black)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-FF2E93?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00E5FF?style=for-the-badge&logo=cplusplus&logoColor=black)
+![Python](https://img.shields.io/badge/Python-FF2E93?style=for-the-badge&logo=python&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-00E5FF?style=for-the-badge&logo=internetcomputer&logoColor=black)
 
 </div>
 
 <br/>
 
-## <img src="https://cdn.simpleicons.org/arduino/00979D" height="28" align="center"/>&nbsp; void setup() : About Me
+## <img src="https://cdn.simpleicons.org/arduino/00E5FF" height="28" align="center"/>&nbsp; void setup() : About Me
 
 ```cpp
 #include <Abya.h>
@@ -40,7 +40,7 @@ void loop() {
 
 <br/>
 
-## <img src="https://cdn.simpleicons.org/raspberrypi/C51A4A" height="28" align="center"/>&nbsp; System Status
+## <img src="https://cdn.simpleicons.org/raspberrypi/FF2E93" height="28" align="center"/>&nbsp; System Status
 
 <div align="center">
 
@@ -57,7 +57,7 @@ void loop() {
 
 <br/>
 
-## <img src="https://cdn.simpleicons.org/platformio/00FF9C" height="28" align="center"/>&nbsp; Tools and Tech Stack
+## <img src="https://cdn.simpleicons.org/platformio/00E5FF" height="28" align="center"/>&nbsp; Tools and Tech Stack
 
 <h3>Hardware</h3>
 <p align="left">
@@ -82,23 +82,24 @@ void loop() {
 
 <br/>
 
-## <img src="https://cdn.simpleicons.org/github/00979D" height="28" align="center"/>&nbsp; GitHub Telemetry
+## <img src="https://cdn.simpleicons.org/github/FF2E93" height="28" align="center"/>&nbsp; GitHub Telemetry
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abya-r&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=C51A4A&text_color=ffffff"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abya-r&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=ffffff"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=abya-r&show_icons=true&hide_border=false&bg_color=0B0A12&border_color=FF2E93&title_color=FF2E93&icon_color=00E5FF&text_color=FFFFFF"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abya-r&layout=compact&hide_border=false&bg_color=0B0A12&border_color=00E5FF&title_color=00E5FF&text_color=FFFFFF"/>
 
 </div>
 
 <br/>
 
-## <img src="https://cdn.simpleicons.org/python/00FF9C" height="28" align="center"/>&nbsp; Contribution Snake
+## <img src="https://cdn.simpleicons.org/ghost/00E5FF" height="28" align="center"/>&nbsp; Pac-Man Contribution Game
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abya-r/abya-r/output/github-snake-dark.svg"/>
-  <img alt="snake eating my contribution graph" src="https://raw.githubusercontent.com/abya-r/abya-r/output/github-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abya-r/abya-r/output/pacman-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abya-r/abya-r/output/pacman-contribution-graph.svg"/>
+  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/abya-r/abya-r/output/pacman-contribution-graph-dark.svg"/>
 </picture>
 </div>
 
@@ -108,8 +109,8 @@ void loop() {
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/abya-rao/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/abya-r"><img src="https://img.shields.io/badge/GitHub-abya--r-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/abya-rao/"><img src="https://img.shields.io/badge/LinkedIn-Connect-00E5FF?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
+<a href="https://github.com/abya-r"><img src="https://img.shields.io/badge/GitHub-abya--r-FF2E93?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
@@ -117,4 +118,4 @@ void loop() {
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:75A928,60:00979D,100:00444A&height=140&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0A12,45:FF2E93,100:00E5FF&height=140&section=footer" width="100%"/>
